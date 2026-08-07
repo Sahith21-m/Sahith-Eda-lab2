@@ -1,5 +1,5 @@
 import pandas as pd
-file_path = r'Electrical Data\MOSFET_ID_VGS.csv'
+file_path = r'Electrical Data\MOSFET_ID_VDS.csv'
 df = pd.read_csv(file_path)
 print(df.head()) # the first five rows
 print(df.columns) # the exact column names -- check these!
