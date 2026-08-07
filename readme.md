@@ -78,6 +78,12 @@ CONDUCTANCE(gd):-
 
 ![](2026-08-07-12-27-47.png)
 
+
+--- Output Resistance Calculation ---
+Highest V_GS: 5.0 V
+Average gd in saturation: 0.6760 mS
+Calculated output resistance (ro): 1.48 kΩ
+
 TASK-9
 ------------
 
