@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import matplotlib
 import matplotlib.pyplot as plt
-print("Python3 :", sys.version.split()[0])
+print("Python3123 :", sys.version.split()[0])
 print("numpy3 :", np.__version__) 
 print("pandas3 :", pd.__version__ )
 print("matplotlib3:", matplotlib.__version__ )
