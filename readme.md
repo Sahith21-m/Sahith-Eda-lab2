@@ -86,6 +86,11 @@ Calculated output resistance (ro): 1.48 kΩ
 
 TASK-9
 ------------
-![](2026-08-07-12-55-14.png)
+![](2026-08-07-13-04-09.png)
+
+THE PEAK OF THE GIVEN GRAPH IS 11.39ms at max Vds 5V
+
+TASK-10
+----------------
 
 
