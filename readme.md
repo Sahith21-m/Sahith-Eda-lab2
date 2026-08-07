@@ -1,9 +1,16 @@
+TASK-1
+-------
+
 Python : 3.13.14
 numpy : 2.3.5
 pandas : 2.3.3
 matplotlib: 3.10.8
 
 ![](2026-08-07-10-30-08.png)
+
+
+TASK-2
+---------
 
 
 
@@ -13,9 +20,8 @@ matplotlib: 3.10.8
 
 \* 52e9387 First
 
-
-
-
+TASK-3
+---------
 
 \#branching
 
@@ -28,4 +34,13 @@ matplotlib: 3.10.8
 \* 5af9b63 second
 
 \* 52e9387 First
+TASK-4
+---------
+MERGED BY ORT METHOD
+
+TASK-5
+----------
+
+
+
 
