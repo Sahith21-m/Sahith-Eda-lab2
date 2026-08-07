@@ -8,6 +8,8 @@ print("numpy3 :", np.__version__)
 print("pandas3 :", pd.__version__ )
 print("matplotlib3:", matplotlib.__version__ )
 print("25EC01021")
+print("12/06/2007")
+
 
 # a one-line smoke test of the plotting back-end
 plt.plot([0, 1, 2, 3], [0, 1, 4, 9], marker="o")
