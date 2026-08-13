@@ -92,5 +92,9 @@ THE PEAK OF THE GIVEN GRAPH IS 11.39ms at max Vds 5V
 
 TASK-10
 ----------------
+![](2026-08-13-08-25-58.png)\
+Overall Peak gm: 11.3900 mS at V_GS = 5.00 V (V_DS = 5.0 V)\
+Linear Fit Equation: I_D = 9.6650 * V_GS + (-24.7500)\
+Estimated Threshold Voltage (V_T): 2.5608 V
 
 
