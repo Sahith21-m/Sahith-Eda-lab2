@@ -99,7 +99,7 @@ Estimated Threshold Voltage (V_T): 2.5608 V
 
 TASK-11
 ---------------
-I-V_Temperatures.png
+![](I-V_Temperatures.png)\
 This is the I-V charectistics for different temperatures.
 
 
