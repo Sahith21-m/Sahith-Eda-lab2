@@ -102,4 +102,14 @@ TASK-11
 ![](I-V_Temperatures.png)\
 This is the I-V charectistics for different temperatures.
 
+TASK-12
+------------------
+
+SPICE LEVEL-1
+![](MOSFET_Level1_ID_VDS.png)\
+
+SPICE LEVEL-2
+
+![](MOSFET_Level3_ID_VDS.png)\
+
 

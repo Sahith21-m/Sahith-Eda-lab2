@@ -9,6 +9,7 @@ for T, group in data.groupby('T (C)'):
         group['V (V)'],  
         group['I (mA)'],  
         marker='o',  
+        
         linewidth=2,  
         label=f'Temperature = {T} °C'
     )
