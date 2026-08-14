@@ -3,8 +3,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # 1. Load the dataset
-file_path = r'Electrical Data\MOSFET_ID_VDS.csv'
-dft = pd.read_csv(file_path)   # columns: V_DS (V), V_GS (V), I_D (mA)
+file_path = r'Electrical Data\MOSFET_ID_VGS.csv'
+dft = pd.read_csv(file_path)   # columns: V_GS (V), V_DS (V), I_D (mA)
 
 # 2. Create subplots
 fig, ax = plt.subplots(1, 2, figsize=(12, 5))
@@ -102,5 +102,5 @@ for a in ax:
     a.legend(fontsize=9)
 
 plt.tight_layout()
-plt.savefig('gm_transfer_vt_extrapolation.png', dpi=300)
+plt.savefig('gm_transfer_vt_extrapolation.png', dpi=350)
 plt.show()

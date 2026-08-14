@@ -97,4 +97,9 @@ Overall Peak gm: 11.3900 mS at V_GS = 5.00 V (V_DS = 5.0 V)\
 Linear Fit Equation: I_D = 9.6650 * V_GS + (-24.7500)\
 Estimated Threshold Voltage (V_T): 2.5608 V
 
+TASK-11
+---------------
+I-V_Temperatures.png
+This is the I-V charectistics for different temperatures.
+
 

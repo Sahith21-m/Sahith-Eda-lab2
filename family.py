@@ -86,7 +86,7 @@ plt.savefig('gd_vds.png', dpi=300)
 max_vgs = df['V_GS (V)'].max()
 high_vgs_group = df[df['V_GS (V)'] == max_vgs]
 
-# Filter for the saturation region (e.g., where V_DS >= 3.0 V)
+
 sat_mask = high_vgs_group['V_DS (V)'] >= 3.0
 sat_vds = high_vgs_group.loc[sat_mask, 'V_DS (V)']
 sat_id = high_vgs_group.loc[sat_mask, 'I_D (mA)']
@@ -102,6 +102,5 @@ print(f"Average gd in saturation: {avg_gd_mS:.4f} mS")
 print(f"Calculated output resistance (ro): {ro_kohm:.2f} kΩ")
 
 #
-# 7. Display every figure that was created
-#
+
 plt.show()
