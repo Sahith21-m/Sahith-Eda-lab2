@@ -113,3 +113,15 @@ SPICE LEVEL-2
 ![](MOSFET_Level3_ID_VDS.png)\
 
 
+BONUS TASK
+---------------------
+
+![](2026-08-14-12-35-40.png)
+
+LOG Y
+
+![](2026-08-14-12-35-58.png)
+
+CONDUCTANCE
+
+![](2026-08-14-12-38-51.png)
